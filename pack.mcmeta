@@ -1,8 +1,7 @@
 {
-  "pack": {
-    "description": "CTM Overhaul",
-		"pack_format": 64,
-		"min_format": 15,
-		"max_format": 64
+  	"pack": {
+    	"description": "CTM Overhaul",
+		"min_format": 69,
+		"max_format": 104
 	}
 }
