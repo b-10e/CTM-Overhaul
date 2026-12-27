@@ -3,6 +3,6 @@
     "description": "CTM Overhaul",
 		"pack_format": 64,
 		"min_format": 15,
-		"max_format": 75
+		"max_format": 64
 	}
 }
